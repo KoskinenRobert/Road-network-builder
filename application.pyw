@@ -15,21 +15,20 @@ class RoadNetworkBuilder():
         self.command1 = "setblock ~{} ~1 ~{} minecraft:red_wool\n"
         self.command2 = "setblock ~{} ~1 ~{} minecraft:blue_wool\n"
 
-        world_name = "Kaupunki"
-        image_name = "2026-03-15_10.27.14.png"
+        world_name = "world"
+        image_name = "picture.png"
 
         if platform == "linux" or platform == "linux2":
-            self.file_path = r"/home/user/.minecraft/forge 1.12.2/saves/{}/data/functions/digi/funktio1.mcfunction".format(world_name)
-            self.map_file = r"/home/user/.minecraft/forge 1.12.2/screenshots/{}".format(image_name)
+            self.file_path = r"{}".format(world_name)
+            self.map_file = r"{}".format(image_name)
         elif platform == "win32":
-            self.file_path = r"C:\Users\User\AppData\Roaming\.minecraft\fabric 26.1.2\saves\3D-testi\datapacks\datapakki\data\funktiot\function\funktio.mcfunction"
-            #self.file_path = r"C:\Users\User\AppData\Roaming\.minecraft\fabric 26.1.2\saves\{}\datapacks\datapakki\data\funktiot\function\funktio1.mcfunction".format(world_name)
-            self.map_file = r"C:\Users\User\Pictures\Screenshots\{}".format(image_name)
+            self.file_path = r"{}".format(world_name)
+            self.map_file = r"{}".format(image_name)
 
         if platform == "linux" or platform == "linux2":
-            self.backup = r"/home/user/Työpöytä/Nykyinen projekti"
+            self.backup = r"current_project"
         elif platform == "win32":
-            self.backup = r"C:\Users\User\PycharmProjects\pythonProject\Minecraft-ohjelmat\Nykyinen projekti"
+            self.backup = r"current_project"
 
         self.scale = 3.4
 
@@ -53,7 +52,7 @@ class RoadNetworkBuilder():
         elif platform == "win32":
             self.window.geometry("1654x909")
         self.window.configure(bg="#B7AAA7")
-        self.window.title("Automatic Road Network Builder (ATR)")
+        self.window.title("Automatic Road Network Builder")
 
         self.frame1 = Frame(self.window, bg="#B7AAA7", borderwidth=10)
         self.frame2 = Frame(self.window, bg="#B7AAA7", borderwidth=10)
