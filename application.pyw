@@ -335,7 +335,7 @@ class RoadNetworkBuilder():
 
         self.text_point1 = Label(self.window3, text="Point 1 (x y)", font=self.font_bold, width=13, borderwidth=3, bg="#B7AAA7")
         self.text_point2 = Label(self.window3, text="Point 2 (x y)", font=self.font_bold, width=13, borderwidth=3, bg="#B7AAA7")
-        self.text_thickness = Label(self.window3, text="   Thickness r", font=self.font_bold, width=15, borderwidth=3, bg="#B7AAA7")
+        self.text_thickness = Label(self.window3, text="Thickness r", font=self.font_bold, width=15, borderwidth=3, bg="#B7AAA7")
         self.text_parallel = Label(self.frame2, text="Parallel", font=self.font_bold, width=22, borderwidth=3, bg="#BC9186")
         self.text_parallel_distance = Label(self.frame2, text="Distance and +/-", font=self.font_bold, width=22, borderwidth=3, bg="#BC9186")
         self.text_perpendicular = Label(self.frame2, text="Perpendicular", font=self.font_bold, width=22, borderwidth=3, bg="#BC9186")
@@ -858,10 +858,10 @@ class RoadNetworkBuilder():
         self.try_again5 = Button(self.window5, text="Try again", command=lambda: self.InterpolationPolynomialStep(4), font=self.font_bold, width=24, borderwidth=3, bg="gray", foreground="red")
         self.change_sign_button5 = Button(self.window5, text="Repair", command=lambda: self.InterpolationPolynomialStep(5), font=self.font_bold, width=24, borderwidth=3, bg="gray")
 
-        self.change_sign_instruction5 = Label(self.window5, text="     Index", font=self.font_bold, width=12, borderwidth=3, bg="#B7AAA7")
+        self.change_sign_instruction5 = Label(self.window5, text="Index", font=self.font_bold, width=12, borderwidth=3, bg="#B7AAA7")
         self.change_sign_entry5 = Entry(self.window5, font=self.font_italic, borderwidth=3)
 
-        self.thickness_label5 = Label(self.window5, text="  Thickness (d)", font=self.font_bold, width=16, borderwidth=3, bg="#B7AAA7")
+        self.thickness_label5 = Label(self.window5, text="Thickness (d)", font=self.font_bold, width=16, borderwidth=3, bg="#B7AAA7")
         self.thickness5 = Entry(self.window5, font=self.font_italic, width=11, borderwidth=3)
 
         if platform == "linux" or platform == "linux2":
